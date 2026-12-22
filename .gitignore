@@ -1,0 +1,12 @@
+dist/
+worker/index.js
+.local/
+.openai/
+node_modules/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.tar.gz
+*.log

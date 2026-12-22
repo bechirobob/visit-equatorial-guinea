@@ -1,0 +1,14 @@
+{
+  "name": "visit-equatorial-guinea",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "start": "node scripts/preview.mjs",
+    "test": "node scripts/test.mjs && node scripts/test-completion.mjs && node scripts/test-visitor.mjs && node scripts/test-offline.mjs && node scripts/test-isolated-controls.mjs && node scripts/test-statistics-presentation.mjs",
+    "validate": "node scripts/validate-artifact.mjs"
+  }
+}
